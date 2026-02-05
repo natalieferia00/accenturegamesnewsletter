@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reto Accenture - Sopa de Letras Tecnológica</title>
+    <link rel="stylesheet" href="sopa_de_letras.css">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Share+Tech+Mono&display=swap">
+    <link rel="stylesheet" href="retro-buttons.css">
+</head>
+
+<body>
+    <div class="game-container">
+        <div class="back-button-container">
+            <button class="retro-button" id="back-to-index">Inicio</button>
+        </div>
+        <div class="timer-retro" id="timer-display">00:00</div>
+        <div class="sopa-de-letras-container">
+            <h2 class="game-title">Sopa de Letras Tecnológica</h2>
+            <div class="grid-container">
+            </div>
+            <div class="controls-container">
+                <h3>Palabras a Encontrar:</h3>
+                <ul class="word-list">
+                </ul>
+                <p class="found-words">Palabras Encontradas: <span id="found-count">0</span> / <span
+                        id="total-count">30</span></p>
+            </div>
+        </div>
+        <div id="win-message" class="win-message"></div>
+        <div class="navigation-buttons">
+            <button class="retro-button" id="next-button">Siguiente</button>
+        </div>
+    </div>
+
+    <script src="sopa_de_letras.js"></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const nextButton = document.getElementById('next-button');
+            if (nextButton) {
+                nextButton.addEventListener('click', () => {
+                    window.location.href = 'crucigrama.html';
+                });
+            }
+        });
+    </script>
+</body>
+
+</html>

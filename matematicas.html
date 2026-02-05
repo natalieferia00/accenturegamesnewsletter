@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reto Matemático Retro</title>
+    <link rel="stylesheet" href="matematicas_retro.css">
+    <link rel="stylesheet" href="retro-buttons.css">
+    <style>
+        /* Estilos existentes */
+        .timer-retro {
+            font-family: 'Share Tech Mono', monospace;
+            font-size: 2em;
+            color: #fff;
+            background-color: #333;
+            padding: 10px;
+            border-radius: 5px;
+            margin-bottom: 20px;
+            text-align: center;
+            box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.5);
+        }
+
+        .navigation-buttons {
+            display: flex;
+            justify-content: center;
+            margin-top: 20px;
+        }
+
+        .navigation-buttons button {
+            margin: 0 10px;
+        }
+
+        #result-message {
+            margin-top: 10px;
+            font-weight: bold;
+        }
+
+        .back-button-container {
+            position: absolute;
+            top: 10px;
+            left: 10px;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="game-container">
+        <div class="back-button-container">
+            <button class="retro-button" id="back-button">Atrás</button>
+        </div>
+        <h1 class="retro-title">RETO MATEMÁTICO</h1>
+        <div id="game-section">
+            <h2 id="section-title">Fácil</h2>
+            <div id="exercise">
+                <span id="problem"></span> = <input type="number" id="answer">
+            </div>
+            <div class="hud">
+                <div class="timer">Tiempo: <span id="exercise-timer">10</span></div>
+                <div class="score">Puntos: <span id="score">0</span></div>
+            </div>
+            <div class="navigation-buttons">
+                <button class="retro-button" id="next-level-button" style="display: none;">Siguiente Nivel</button>
+                <button class="retro-button" id="next-game-button">Siguiente Juego</button>
+            </div>
+            <div id="result-message" class="retro-text"></div>
+        </div>
+        <div id="final-message" class="retro-text final-message"></div>
+    </div>
+    <script src="matematicas_retro.js"></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const backButton = document.getElementById('back-button');
+            if (backButton) {
+                backButton.addEventListener('click', () => {
+                    window.location.href = 'conectarbotones.html';
+                });
+            }
+
+        
+        });
+    </script>
+</body>
+
+</html>

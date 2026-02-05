@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reto Accenture - Crucigrama Tecnológico</title>
+    <link rel="stylesheet" href="crucigrama.css">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Share+Tech+Mono&display=swap">
+    <link rel="stylesheet" href="retro-buttons.css">
+</head>
+<body>
+    <div class="crucigrama-container">
+        <div class="back-button-container">
+            <button class="retro-button" id="back-button-crucigrama">Atrás</button>
+        </div>
+        <h2 class="game-title">Crucigrama Tecnológico</h2>
+        <div class="crucigrama-grid">
+        </div>
+        <div class="clues-container">
+            <div class="clues-horizontal">
+                <h3 class="clue-title">Horizontal</h3>
+                <ol class="clue-list" id="horizontal-clues">
+                </ol>
+            </div>
+            <div class="clues-vertical">
+                <h3 class="clue-title">Vertical</h3>
+                <ol class="clue-list" id="vertical-clues">
+                </ol>
+            </div>
+        </div>
+        <div class="navigation-buttons">
+            <button class="retro-button" id="next-button">Siguiente</button>
+        </div>
+    </div>
+
+    <script src="crucigrama.js"></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const nextButton = document.getElementById('next-button');
+            if (nextButton) {
+                nextButton.addEventListener('click', () => {
+                    window.location.href = 'conectarbotones.html';
+                });
+            }
+        });
+    </script>
+</body>
+</html>

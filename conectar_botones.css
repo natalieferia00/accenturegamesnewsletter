@@ -1,0 +1,119 @@
+body {
+    font-family: 'Share Tech Mono', monospace;
+    margin: 0;
+    background-color: #111;
+    color: #eee;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+}
+
+.game-container {
+    background-color: #222;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.5);
+    text-align: center;
+}
+
+h1 {
+    color: #A100FF;
+    margin-bottom: 10px;
+    font-size: 2em;
+    text-shadow: 2px 2px #000;
+}
+
+.hud {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 90%;
+    max-width: 600px;
+    margin-bottom: 20px;
+}
+
+.timer {
+    font-size: 1.1em;
+}
+
+.board {
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);
+    grid-gap: 15px; 
+    margin-bottom: 20px;
+    width: 90%;
+    max-width: 600px;
+}
+
+.button-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.connect-button {
+    width: 45px; 
+    height: 45px;
+    border-radius: 50%;
+    border: none;
+    cursor: pointer;
+    box-shadow: 0 0 8px rgba(0, 0, 0, 0.7);
+    transition: transform 0.2s ease-in-out, box-shadow 0.2s ease-in-out;
+}
+
+.connect-button:hover {
+    transform: scale(1.1);
+    box-shadow: 0 0 12px rgba(0, 0, 0, 0.9);
+}
+
+.connect-button.selected {
+    border: 2px solid #fff;
+}
+
+.connect-button.connected {
+    opacity: 0.7;
+}
+
+/* Estilos de color fosforescente */
+.color-1 { background-color: #A100FF; box-shadow: 0 0 10px #A100FF; }
+.color-2 { background-color: #FF00FF; box-shadow: 0 0 10px #FF00FF; }
+.color-3 { background-color: #00FFFF; box-shadow: 0 0 10px #00FFFF; }
+.color-4 { background-color: #FFFF00; box-shadow: 0 0 10px #FFFF00; }
+.color-5 { background-color: #00FF00; box-shadow: 0 0 10px #00FF00; }
+.color-6 { background-color: #FFA500; box-shadow: 0 0 10px #FFA500; }
+.color-7 { background-color: #808080; box-shadow: 0 0 10px #808080; }
+.color-8 { background-color: #FFFFFF; box-shadow: 0 0 10px #FFFFFF; }
+
+.controls {
+    margin-top: 20px;
+    display: flex;
+    gap: 20px;
+    align-items: center;
+    justify-content: center;
+}
+
+button {
+    font-family: 'Share Tech Mono', monospace;
+    background-color: #333;
+    color: #A100FF;
+    border: 2px solid #A100FF;
+    padding: 8px 16px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 0.9em;
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+button:hover {
+    background-color: #A100FF;
+    color: #000;
+}
+
+.results {
+    margin-top: 20px;
+    font-size: 1em;
+    color: #eee;
+    text-align: center;
+}

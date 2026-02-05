@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pares Espejo Simple Accenture (Futurista)</title>
+    <link rel="stylesheet" href="pares_espejo.css">
+    <link rel="stylesheet" href="retro-buttons.css">
+</head>
+<body>
+    <div class="game-container">
+        <div class="finish-button-container">
+            <button class="retro-button" id="finish-button-pares">Finalizar</button>
+        </div>
+        <div class="back-button-container">
+            <button class="retro-button" id="back-button-pares">Atrás</button>
+        </div>
+        <h1 class="futuristic-title">PARES ESPEJO</h1>
+        <div class="task-container">
+            <div class="reference-grid"></div>
+            <div class="drawing-grid"></div>
+        </div>
+        <div class="hud">
+            <div class="exercise-number">Ejercicio: <span id="exercise-number">1</span>/20</div>
+            <div class="timer">Tiempo: <span id="timer">0.00</span> s</div>
+        </div>
+        <button id="checkButton">VERIFICAR</button>
+        <div id="message" class="message"></div>
+        <div id="finalMessage" class="final-message"></div>
+    </div>
+    <script src="pares_espejo.js"></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const backButtonPares = document.getElementById('back-button-pares');
+            if (backButtonPares) {
+                backButtonPares.addEventListener('click', () => {
+                    window.location.href = 'matematicas.html';
+                });
+            }
+        });
+    </script>
+</body>
+</html>

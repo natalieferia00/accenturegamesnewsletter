@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Conectar Botones Fosforescentes (Difícil)</title>
+    <link rel="stylesheet" href="conectar_botones.css">
+    <link rel="stylesheet" href="retro-buttons.css">
+</head>
+<body>
+    <div class="game-container">
+        <div class="back-button-container">
+            <button class="retro-button" id="back-button-conectar">Atrás</button>
+        </div>
+        <h1>Conectar Colores</h1>
+        <p class="game-description">Junta todos los pares<br>lo más rápido posible.</p>
+        <div class="hud">
+            <div class="timer">Tiempo: <span id="timer">10:00</span></div>
+            <button id="finishButton">Finalizar</button>
+        </div>
+        <div class="board">
+        </div>
+        <div class="controls">
+            <button id="resetButton">Reiniciar</button>
+            <span id="connections">Conexiones: 0</span>
+        </div>
+        <div id="results" class="results"></div>
+        <div class="navigation-buttons">
+            <button class="retro-button" id="next-button">Siguiente</button>
+        </div>
+    </div>
+    <script src="conectar_botones.js"></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const nextButton = document.getElementById('next-button');
+            if (nextButton) {
+                nextButton.addEventListener('click', () => {
+                    window.location.href = 'matematicas.html';
+                });
+            }
+
+            const backButtonConectar = document.getElementById('back-button-conectar');
+            if (backButtonConectar) {
+                backButtonConectar.addEventListener('click', () => {
+                    window.location.href = 'crucigrama.html';
+                });
+            }
+        });
+    </script>
+</body>
+</html>

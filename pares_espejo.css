@@ -1,0 +1,182 @@
+
+
+.game-container {
+    position: relative; 
+   
+}
+
+.back-button-container {
+    position: absolute;
+    top: 10px;
+    left: 10px;
+    z-index: 10; 
+}
+
+.finish-button-container {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    z-index: 10;
+}
+
+
+
+
+
+body {
+    font-family: 'Share Tech Mono', monospace;
+    margin: 0;
+    background-color: #000;
+    color: #eee;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 20px; 
+    box-sizing: border-box;
+}
+
+.game-container {
+    background-color: #111;
+    padding: 30px; 
+    border-radius: 10px;
+    box-shadow: 0 6px 12px rgba(161, 0, 255, 0.3);
+    text-align: center;
+    max-width: 95%; 
+    margin: 20px; 
+}
+
+.futuristic-title {
+    color: #A100FF;
+    margin-bottom: 20px; 
+    font-size: 2em; 
+    letter-spacing: 0.1em;
+    text-shadow: 2px 2px #333;
+}
+
+.task-container {
+    display: flex;
+    flex-direction: column;
+    gap: 30px; 
+    margin-bottom: 20px; 
+    align-items: center; 
+}
+
+@media (min-width: 768px) {
+    .task-container {
+        flex-direction: row; 
+        gap: 50px;
+    }
+    .futuristic-title {
+        font-size: 2.5em;
+        margin-bottom: 30px;
+    }
+    .game-container {
+        padding: 40px;
+        max-width: 800px; 
+        margin: 40px;
+    }
+}
+
+.reference-grid, .drawing-grid {
+    width: 250px; 
+    height: 250px; 
+    border: 2px solid #333;
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    grid-template-rows: repeat(5, 1fr);
+    background-color: #222;
+}
+
+@media (min-width: 768px) {
+    .reference-grid, .drawing-grid {
+        width: 300px;
+        height: 300px;
+    }
+}
+
+.reference-grid div, .drawing-grid div {
+    border: 1px solid #444;
+    box-sizing: border-box;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #888;
+    transition: background-color 0.2s ease;
+    font-size: 0.8em; 
+}
+
+@media (min-width: 768px) {
+    .reference-grid div, .drawing-grid div {
+        font-size: 1em;
+    }
+}
+
+.reference-grid .filled {
+    background-color: #A100FF;
+}
+
+.drawing-grid div:hover {
+    background-color: rgba(161, 0, 255, 0.2);
+}
+
+.drawing-grid .selected {
+    background-color: #A100FF;
+}
+
+.hud {
+    display: flex;
+    flex-direction: column; 
+    gap: 15px;
+    margin-bottom: 20px; 
+    color: #ddd;
+    align-items: center; 
+}
+
+@media (min-width: 768px) {
+    .hud {
+        flex-direction: row;
+        justify-content: space-between;
+        margin-bottom: 30px;
+    }
+}
+
+button {
+    font-family: 'Share Tech Mono', monospace;
+    background-color: #333;
+    color: #A100FF;
+    border: 2px solid #A100FF;
+    padding: 10px 20px; 
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 1em; 
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+@media (min-width: 768px) {
+    button {
+        padding: 12px 25px;
+        font-size: 1.1em;
+    }
+}
+
+button:hover {
+    background-color: #A100FF;
+    color: #000;
+}
+
+.message {
+    color: #FF4500;
+    margin-top: 10px; 
+    font-weight: bold;
+    font-size: 0.9em; 
+}
+
+.final-message {
+    margin-top: 20px; 
+    font-weight: bold;
+    color: #00FF7F;
+    font-size: 1.1em; 
+}
+
+@import url('https://fonts.googleapis.com/css2?family=Share+Tech+Mono&display=swap');

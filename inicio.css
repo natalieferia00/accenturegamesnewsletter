@@ -1,0 +1,213 @@
+:root {
+    --primary-neon: #00fbff;
+    --secondary-neon: #ff00ff;
+    --bg-dark: #050505;
+    --card-bg: rgba(10, 10, 10, 0.9);
+    --cyber-font: 'Orbitron', sans-serif;
+    --body-font: 'Rajdhani', sans-serif;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-color: var(--bg-dark);
+    color: #fff;
+    font-family: var(--body-font);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+    position: relative;
+}
+
+/* --- Efectos de Pantalla --- */
+.scanner-lines {
+    position: fixed;
+    top: 0; left: 0; width: 100%; height: 100%;
+    background: linear-gradient(rgba(18, 16, 16, 0) 50%, rgba(0, 0, 0, 0.25) 50%), 
+                linear-gradient(90deg, rgba(255, 0, 0, 0.06), rgba(0, 255, 0, 0.02), rgba(0, 0, 255, 0.06));
+    background-size: 100% 4px, 3px 100%;
+    pointer-events: none;
+    z-index: 10;
+}
+
+.noise-overlay {
+    position: fixed;
+    top: 0; left: 0; width: 100%; height: 100%;
+    background: url('https://grainy-gradients.vercel.app/noise.svg');
+    opacity: 0.05;
+    pointer-events: none;
+    z-index: 9;
+}
+
+/* --- Contenedor Principal --- */
+.cyber-container {
+    display: flex;
+    width: 90%;
+    max-width: 1200px;
+    height: 80vh;
+    background: var(--card-bg);
+    border: 1px solid rgba(0, 251, 255, 0.3);
+    clip-path: polygon(0 5%, 5% 0, 100% 0, 100% 95%, 95% 100%, 0 100%);
+    box-shadow: 0 0 30px rgba(0, 0, 0, 1), inset 0 0 20px rgba(0, 251, 255, 0.1);
+    position: relative;
+    z-index: 5;
+}
+
+/* --- Sección Izquierda --- */
+.left-section {
+    flex: 1.2;
+    padding: 60px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    border-right: 1px solid rgba(255, 0, 255, 0.2);
+    background: radial-gradient(circle at 0% 50%, rgba(255, 0, 255, 0.1) 0%, transparent 70%);
+}
+
+.system-status {
+    color: var(--primary-neon);
+    font-size: 0.8rem;
+    letter-spacing: 4px;
+    margin-bottom: 10px;
+    opacity: 0.8;
+}
+
+.cyber-title {
+    font-family: var(--cyber-font);
+    font-size: clamp(2rem, 5vw, 4.5rem);
+    line-height: 0.9;
+    margin-bottom: 30px;
+    text-transform: uppercase;
+    position: relative;
+}
+
+.accent-text {
+    color: var(--secondary-neon);
+    text-shadow: 3px 3px 0px #222, 0 0 20px rgba(255, 0, 255, 0.5);
+}
+
+.glitch-line {
+    width: 100px;
+    height: 4px;
+    background: var(--primary-neon);
+    margin-bottom: 20px;
+    box-shadow: 0 0 10px var(--primary-neon);
+}
+
+.catch-phrase {
+    font-size: 1.1rem;
+    color: rgba(255, 255, 255, 0.7);
+    line-height: 1.6;
+    max-width: 400px;
+}
+
+/* --- Sección Derecha (Menú) --- */
+.right-section {
+    flex: 0.8;
+    background: rgba(0, 0, 0, 0.4);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.level-menu-wrapper {
+    width: 80%;
+}
+
+.menu-header {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 30px;
+}
+
+.level-title {
+    font-family: var(--cyber-font);
+    font-size: 1.5rem;
+    letter-spacing: 2px;
+}
+
+.pulse-dot {
+    width: 10px;
+    height: 10px;
+    background: var(--primary-neon);
+    border-radius: 50%;
+    animation: pulse 1.5s infinite;
+}
+
+/* --- Botones Estilo Cyber --- */
+.level-list {
+    list-style: none;
+}
+
+.level-item {
+    margin-bottom: 15px;
+}
+
+.cyber-button {
+    width: 100%;
+    background: transparent;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    padding: 15px 25px;
+    color: #fff;
+    font-family: var(--cyber-font);
+    display: flex;
+    align-items: center;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    clip-path: polygon(0 0, 95% 0, 100% 30%, 100% 100%, 5% 100%, 0 70%);
+    position: relative;
+}
+
+.btn-id {
+    color: var(--primary-neon);
+    margin-right: 20px;
+    font-size: 0.9rem;
+    font-weight: bold;
+}
+
+.btn-text {
+    font-size: 1rem;
+    letter-spacing: 1px;
+}
+
+.cyber-button:hover {
+    background: rgba(0, 251, 255, 0.1);
+    border-color: var(--primary-neon);
+    transform: translateX(10px);
+    box-shadow: -5px 0 15px rgba(0, 251, 255, 0.3);
+}
+
+.cyber-button:active {
+    transform: scale(0.98) translateX(5px);
+}
+
+/* --- Animaciones --- */
+@keyframes pulse {
+    0% { transform: scale(1); opacity: 1; box-shadow: 0 0 0 0 rgba(0, 251, 255, 0.7); }
+    70% { transform: scale(1.2); opacity: 0.5; box-shadow: 0 0 0 10px rgba(0, 251, 255, 0); }
+    100% { transform: scale(1); opacity: 1; }
+}
+
+/* --- Mobile --- */
+@media (max-width: 768px) {
+    .cyber-container {
+        flex-direction: column;
+        height: auto;
+        margin: 20px;
+    }
+    .left-section {
+        padding: 30px;
+        border-right: none;
+        border-bottom: 1px solid rgba(255, 0, 255, 0.2);
+    }
+    .right-section {
+        padding: 40px 20px;
+    }
+}

@@ -1,0 +1,142 @@
+
+.retro-button {
+    font-family: 'Share Tech Mono', monospace;
+    font-size: 1.2em; 
+    color: #fff;
+    background-color: #333;
+    padding: 10px 20px;
+    border-radius: 5px;
+    border: none; 
+    cursor: pointer;
+    box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.5);
+    transition: background-color 0.3s ease; 
+}
+
+.retro-button:hover {
+    background-color: #555; 
+}
+
+.navigation-buttons {
+    display: flex;
+    justify-content: center;
+    margin-top: 20px;
+}
+
+.navigation-buttons button {
+    margin: 0 10px;
+}
+
+
+body {
+    font-family: 'VT323', monospace;
+    margin: 0;
+    background-color: #000;
+    color: #A100FF; 
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 20px;
+    box-sizing: border-box;
+}
+
+.game-container {
+    background-color: #222;
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(98, 9, 105, 0.2);
+    text-align: center;
+}
+
+.retro-title {
+    font-size: 2.5em;
+    margin-bottom: 20px;
+    text-shadow: 2px 2px #2a0242;
+}
+
+#game-section {
+    margin-bottom: 30px;
+}
+
+#section-title {
+    font-size: 1.8em;
+    margin-bottom: 10px;
+    color: #ffffff; 
+    text-shadow: 1px 1px #008080;
+}
+
+#exercise {
+    font-size: 1.5em;
+    margin-bottom: 15px;
+}
+
+#problem {
+    margin-right: 10px;
+}
+
+#answer {
+    background-color: #2a0242;
+    color: #A100FF;
+    border: 2px solid #2a0242;
+    padding: 8px;
+    font-family: 'VT323', monospace;
+    font-size: 1.2em;
+    width: 80px;
+    text-align: center;
+    outline: none;
+}
+
+.hud {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 15px;
+}
+
+.timer, .score {
+    font-size: 1.1em;
+}
+
+#exercise-timer {
+    color: #ffffff; 
+}
+
+#score {
+    color: #ffffff; 
+}
+
+#next-button {
+    background-color: #A100FF;
+    color: #ffffff;
+    border: 2px solid #A100FF;
+    padding: 10px 20px;
+    font-family: 'VT323', monospace;
+    font-size: 1.2em;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+#next-button:hover {
+    background-color: #A100FF;
+    color: #000;
+}
+
+#result-message {
+    margin-top: 15px;
+    font-size: 1.1em;
+    color: #ffffff; 
+}
+
+.retro-text {
+    font-family: 'VT323', monospace;
+}
+
+.final-message {
+    font-size: 1.5em;
+    margin-top: 30px;
+    color: #00FFFF;
+    text-shadow: 2px 2px #008080;
+}
+
+
+@import url('https://fonts.googleapis.com/css2?family=VT323&display=swap');
